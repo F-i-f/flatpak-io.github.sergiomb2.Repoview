@@ -80,7 +80,10 @@ cleanup:
   - /bin/rpmsign
   - /bin/rpmsort
   - /bin/rpmspec
+  - /bin/rpmuncompress
   - /bin/rpmverify
+  - /bin/rpm-setup-autosign
+  - /bin/scdoc
   - /bin/smtpd.py
   - /build
   - /include
@@ -99,8 +102,9 @@ cleanup:
   - /lib/rpm/pkgconfigdeps.sh
   - /lib/rpm/platform
   - /lib/rpm/rpm.*
-  - /lib/rpm/rpm2cpio.sh
+  - /lib/rpm/rpm-*
   - /lib/rpm/rpm_*
+  - /lib/rpm/rpm2cpio.sh
   - /lib/rpm/rpmdb*
   - /lib/rpm/rpmdeps
   - /lib/rpm/rpmdump
@@ -114,4 +118,6 @@ cleanup:
   - /share/lua
   - /share/man/man1
   - /share/man/man3
+  - /share/man/man5
+  - /share/man/man7
   - /share/man/man8/rpm*
